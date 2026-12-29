@@ -98,7 +98,7 @@ Every release file is signed, and Chapar installs nothing without a valid signat
 
 ## Build from source
 
-Chapar is written in Go. Its UI toolkit, [Yoga](https://github.com/mirzakhany/yoga), renders through GLFW and WebGPU, so building needs CGO and a C compiler:
+Chapar is written in Go. Its UI toolkit, [Yoga](https://github.com/yogaui/yoga), renders through GLFW and WebGPU, so building needs CGO and a C compiler:
 
 | OS | What to install |
 |----|-----------------|

@@ -8,7 +8,7 @@ tags: [engineering, yoga]
 summary: "One language, one process, no browser engine: why Chapar draws its own UI with Go and WebGPU, what it costs, and the numbers."
 ---
 
-Most desktop API clients today are web apps in a box: Electron, or a system web view. That's a reasonable choice, since you get the whole web platform and a big pool of people who know it. Chapar went the other way. It's a single Go binary that draws its own UI on the GPU with [Yoga](https://github.com/mirzakhany/yoga). This post explains why, what we gained, and what it cost.
+Most desktop API clients today are web apps in a box: Electron, or a system web view. That's a reasonable choice, since you get the whole web platform and a big pool of people who know it. Chapar went the other way. It's a single Go binary that draws its own UI on the GPU with [Yoga](https://github.com/yogaui/yoga). This post explains why, what we gained, and what it cost.
 
 <!--more-->
 
@@ -62,4 +62,4 @@ We think it's worth it. Chapar opens fast, stays light when it's been open all w
 
 ## Try it
 
-Download Chapar from the [releases page](https://github.com/chapar-rest/chapar/releases) or see [Installation](/docs/gettingstarted/installation/). If you're curious about the toolkit, [Yoga is on GitHub](https://github.com/mirzakhany/yoga), and we're happy to talk about it on [Slack](https://gophers.slack.com/messages/chapar).
+Download Chapar from the [releases page](https://github.com/chapar-rest/chapar/releases) or see [Installation](/docs/gettingstarted/installation/). If you're curious about the toolkit, [Yoga is on GitHub](https://github.com/yogaui/yoga), and we're happy to talk about it on [Slack](https://gophers.slack.com/messages/chapar).

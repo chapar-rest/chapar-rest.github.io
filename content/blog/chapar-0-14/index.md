@@ -26,7 +26,7 @@ Bodies, scripts and responses got multiple cursors, code folding, a find bar wit
 
 ## Yoga 0.49 (0.14)
 
-Chapar draws its UI with [Yoga](https://github.com/mirzakhany/yoga), and 0.14 picks up its latest release:
+Chapar draws its UI with [Yoga](https://github.com/yogaui/yoga), and 0.14 picks up its latest release:
 
 - **Document tabs.** The tab in front joins the request below it. Hover a request's tab to see its method and URL.
 - **Window titles.** The window is named after the tab in front, so the Dock and window switchers tell Chapar windows apart.

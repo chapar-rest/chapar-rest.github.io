@@ -47,7 +47,7 @@ The detail of a timeline step, such as a script's traceback, now wraps long line
 
 ## 0.9.1: cookie values in a narrow pane
 
-With the request and response side by side, the response's **Cookies** tab lost its **Value** and **Flags** columns, and the Value header ran into Domain. Tables now keep their flexible columns readable by narrowing the other text columns, and column headers no longer spill into the next one. The fix is in [Yoga](https://github.com/mirzakhany/yoga), the UI toolkit Chapar is built on, so every table in the app gets it.
+With the request and response side by side, the response's **Cookies** tab lost its **Value** and **Flags** columns, and the Value header ran into Domain. Tables now keep their flexible columns readable by narrowing the other text columns, and column headers no longer spill into the next one. The fix is in [Yoga](https://github.com/yogaui/yoga), the UI toolkit Chapar is built on, so every table in the app gets it.
 
 ## New docs
 

@@ -5,7 +5,7 @@ summary: "About Chapar"
 
 ### What is Chapar?
 
-Chapar is a fast, native API client for REST, gRPC, GraphQL and WebSocket, built with Go, with a built-in proxy for inspecting other apps' traffic. It draws its UI on the GPU with [Yoga](https://github.com/mirzakhany/yoga), so it starts quickly, stays light and runs the same on macOS, Linux and Windows without a browser engine. Your requests, environments and cookies are plain files on your machine: no account, no cloud sync and no telemetry.
+Chapar is a fast, native API client for REST, gRPC, GraphQL and WebSocket, built with Go, with a built-in proxy for inspecting other apps' traffic. It draws its UI on the GPU with [Yoga](https://github.com/yogaui/yoga), so it starts quickly, stays light and runs the same on macOS, Linux and Windows without a browser engine. Your requests, environments and cookies are plain files on your machine: no account, no cloud sync and no telemetry.
 
 ### Project Goals
 
@@ -24,7 +24,7 @@ Herodus described the Chapar as follows:
 
 ### How is Chapar implemented?
 
-Chapar is a single binary written in Go. Its UI is built with [Yoga](https://github.com/mirzakhany/yoga), a GPU-rendered (WebGPU) UI toolkit. Python scripts run in a sandboxed [executor](https://github.com/chapar-rest/python-executor) container.
+Chapar is a single binary written in Go. Its UI is built with [Yoga](https://github.com/yogaui/yoga), a GPU-rendered (WebGPU) UI toolkit. Python scripts run in a sandboxed [executor](https://github.com/chapar-rest/python-executor) container.
 
 ### Current Status
 
